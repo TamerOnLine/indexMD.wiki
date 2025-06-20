@@ -1,5 +1,6 @@
 
-![Screenshot 2025-06-20 065404](https://github.com/user-attachments/assets/2b83eddd-d9a3-4f43-88ed-49bfb89be1cb)
+![indecMD](https://github.com/user-attachments/assets/f127a8ad-fc30-47a0-9b90-20e3a1728f6f)
+
 
 # 🧠 Welcome to the indexMD Wiki
 
