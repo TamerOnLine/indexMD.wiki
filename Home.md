@@ -1,19 +1,30 @@
-
-![indecMD](https://github.com/user-attachments/assets/f127a8ad-fc30-47a0-9b90-20e3a1728f6f)
-
-
 # 🧠 Welcome to the indexMD Wiki
+---
 
-This wiki serves as the central hub for understanding, using, and contributing to the **indexMD** project — a lightweight tool to automate documentation from README to static site.
+![indexMD](https://github.com/user-attachments/assets/f127a8ad-fc30-47a0-9b90-20e3a1728f6f)
+
+---
+
+This wiki serves as the central hub for understanding, using, and contributing to the **indexMD** project — a lightweight tool to automate documentation from `README.md` to a static website.
 
 ---
 
 ## 🚀 What is indexMD?
 
-**indexMD** is a documentation automation system powered by:
-- 📄 Markdown + MkDocs for static site generation
-- 🧠 A CLI control panel for easy workflow
-- 🎨 Theme overrides with custom styles
+indexMD is a documentation automation system powered by:
+
+- 📄 **Markdown + MkDocs** for static site generation  
+- 🧠 **A CLI control panel** for easy workflow  
+- 🎨 **Theme overrides** with custom styles  
+
+---
+
+## 🛠️ Key Components
+
+- 🔁 `README.md` → `index.md` converter  
+- 🎛️ CLI menu with multiple actions:  
+  `build`, `prepare`, `serve`, `deploy`  
+- 🎨 Override support: `extra.css`, `footer.html`, and more
 
 ---
 
@@ -26,22 +37,12 @@ This wiki serves as the central hub for understanding, using, and contributing t
 
 ---
 
-## 🛠️ Key Components
+## 🛠 How to Use
 
-- `README.md` → `index.md` converter
-- CLI menu with multiple actions (build, prepare, serve, deploy)
-- Override support: `extra.css`, `footer.html`, and more
-
----
-
-## 🤝 How to Contribute
-
-1. Fork the repository
-2. Create a new feature branch
-3. Submit a pull request
-
-Have questions or ideas? [Open a discussion](https://github.com/TamerOnLine/indexMD/discussions)
-
----
-
-Let’s build great documentation together! 🚀
+```bash
+git clone https://github.com/TamerOnLine/indexMD.git
+cd indexMD
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+py cli.py
